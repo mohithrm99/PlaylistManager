@@ -1,0 +1,1 @@
+This program is the backend structure for a playlist management system. It uses a doubly-linked list implementation to efficiently manage songs. It includes the ability to make the linked list circular to enable repeating a playlist.
